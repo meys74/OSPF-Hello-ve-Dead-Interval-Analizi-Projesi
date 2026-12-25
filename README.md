@@ -1,4 +1,4 @@
-# OSPF Hello/Dead Interval'in Yakınsama Süresine Etkisi
+# OSPF Hello ve Dead Interval Parametrelerinin Yakınsama Performansı ve Hello Kontrol Trafiği Üzerindeki Etkilerinin Deneysel Analizi
 
 ## Araştırma sorusu
 Hello/Dead interval değerleri, bir bağlantı kesildiğinde OSPF yakınsama süresini nasıl etkiler?
