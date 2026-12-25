@@ -1,3 +1,5 @@
+!!!!!!!!Yeni dosyalar ile güncellenecektir. Şimdilik deneyin sadece ilk halini kapsamaktadır.
+
 # OSPF Hello ve Dead Interval Parametrelerinin Yakınsama Performansı ve Hello Kontrol Trafiği Üzerindeki Etkilerinin Deneysel Analizi
 
 ## Araştırma sorusu
